@@ -5,7 +5,11 @@ env:
 jobs: 
     hello:
          runs-on: ubuntu-latest
+         env: 
+            app_name: gameofthrones
          steps:
             - name: step1
+              env:
+                app_name: letsget
               run: echo "hello guys lets $app_name"
         
