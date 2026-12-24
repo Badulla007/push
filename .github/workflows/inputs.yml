@@ -1,13 +1,16 @@
 name: gameofthrones
 on:
-  push:
+  #push:
   workflow_dispatch:
     inputs:
       departments:
         description: 'Department name'
-        default: 'dev'
-        type: string
-        required: false
+        type: choice
+        options:
+            - dev
+            - swamy
+            - ravi
+            - yash
 
 jobs:
   build:
