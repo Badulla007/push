@@ -1,0 +1,17 @@
+name: gameofthrones
+on:
+  push:
+  workflow_dispatch:
+    inputs:
+      departments:
+        description: 'Department name'
+        default: 'dev'
+        type: string
+        required: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print department
+        run: echo "Department is ${{ inputs.departments }}"
